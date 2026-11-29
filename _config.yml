@@ -1,0 +1,15 @@
+# Kesler Go — Jekyll settings for GitHub Pages
+title: Kesler Go
+url: https://keslergo.com
+baseurl: ""
+timezone: Asia/Manila
+permalink: /:title.html
+exclude:
+  - README.md
+  - POSTING-GUIDE.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: note

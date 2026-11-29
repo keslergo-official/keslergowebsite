@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kesler.chellevergara.com/sitemap.xml
+Sitemap: https://keslergo.com/sitemap.xml

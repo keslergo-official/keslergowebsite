@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,19 +8,18 @@
 <title>Kesler Go — Chinese Metaphysics Consultant</title>
 <meta name="description" content="Bazi, Feng Shui, Date Selection and I Ching with Kesler Go, Chinese Metaphysics Consultant at The Healing House at Palma, Makati.">
 <!-- TESTING: keeps search engines from indexing the test site. Delete this line at launch. -->
-<meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://kesler.chellevergara.com/">
+<link rel="canonical" href="https://keslergo.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:site_name" content="Kesler Go">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kesler.chellevergara.com/">
+<meta property="og:url" content="https://keslergo.com/">
 <meta property="og:title" content="Kesler Go — Chinese Metaphysics Consultant">
 <meta property="og:description" content="Bazi, Feng Shui, Date Selection and I Ching with Kesler Go, Chinese Metaphysics Consultant at The Healing House at Palma, Makati.">
-<meta property="og:image" content="https://kesler.chellevergara.com/assets/img/icon-512.png">
+<meta property="og:image" content="https://keslergo.com/assets/img/icon-512.png">
 <meta property="og:locale" content="en_PH">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Kesler Go", "url": "https://kesler.chellevergara.com/", "image": "https://kesler.chellevergara.com/assets/img/icon-512.png", "description": "Bazi, Feng Shui, Date Selection and I Ching with Kesler Go, Chinese Metaphysics Consultant at The Healing House at Palma, Makati.", "email": "kesler@keslergo.com", "sameAs": ["https://instagram.com/fengshui.go"], "address": {"@type": "PostalAddress", "streetAddress": "The Healing House at Palma", "addressLocality": "Makati", "addressCountry": "PH"}, "founder": {"@type": "Person", "name": "Kesler Go", "alternateName": "Wu Jin Wang", "jobTitle": "Chinese Metaphysics Consultant", "url": "https://kesler.chellevergara.com/about.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Kesler Go", "url": "https://keslergo.com/", "image": "https://keslergo.com/assets/img/icon-512.png", "description": "Bazi, Feng Shui, Date Selection and I Ching with Kesler Go, Chinese Metaphysics Consultant at The Healing House at Palma, Makati.", "email": "kesler@keslergo.com", "sameAs": ["https://instagram.com/fengshui.go"], "address": {"@type": "PostalAddress", "streetAddress": "The Healing House at Palma", "addressLocality": "Makati", "addressCountry": "PH"}, "founder": {"@type": "Person", "name": "Kesler Go", "alternateName": "Wu Jin Wang", "jobTitle": "Chinese Metaphysics Consultant", "url": "https://keslergo.com/about.html"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&amp;family=Figtree:wght@400;500&amp;family=Jost:wght@400;500&amp;family=Libre+Baskerville:ital,wght@0,400;1,400&amp;display=swap">
 <style>
@@ -472,25 +473,13 @@ img{max-width:100%}
 <div>
 <h2 class="h-sec reveal" style="font-size: 32px; color: #000000">Notes from practice</h2>
 <div class="cols-2" style="margin-top: 48px; gap: 48px 40px">
-<div class="reveal" style="display: flex; flex-direction: column; gap: 12px">
-<p class="h-label" style="font-size: 15px; color: #610303">Bazi · Annual Outlook</p>
-<h3 class="h-card" style="font-size: 25px; color: #000000"><a href="2027-year-of-the-fire-goat.html" style="text-decoration: none; color: inherit; font-size: inherit">2027 Year of the Fire Goat: What Comes After the Fire Horse?</a></h3>
-<p class="m-only note-ex">From the ancient warning of 赤馬紅羊劫 to the changing elemental influences of 2027, understanding what the coming year may hold requires looking beyond the zodiac.</p>
-<a class="more" href="2027-year-of-the-fire-goat.html" aria-label="Read the full entry: 2027 Year of the Fire Goat: What Comes After the Fire Horse?" style="color: #000000"><span style="color: #000000">Read the full entry</span> <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+{% for post in site.posts limit: 3 %}<div class="reveal" style="display: flex; flex-direction: column; gap: 12px">
+<p class="h-label" style="font-size: 15px; color: #610303">{{ post.category }}</p>
+<h3 class="h-card" style="font-size: 25px; color: #000000"><a href="{{ post.url | remove_first: '/' }}" style="text-decoration: none; color: inherit; font-size: inherit">{{ post.title_home | default: post.title }}</a></h3>
+<p class="m-only note-ex">{{ post.description }}</p>
+<a class="more" href="{{ post.url | remove_first: '/' }}" aria-label="Read the full entry: {{ post.title | escape }}" style="color: #000000"><span style="color: #000000">Read the full entry</span> <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
 </div>
-<div class="reveal" style="display: flex; flex-direction: column; gap: 12px">
-<p class="h-label" style="font-size: 15px; color: #610303">2027 Zodiac Forecast</p>
-<h3 class="h-card" style="font-size: 25px; color: #000000"><a href="2027-forecast-year-of-the-rat.html" style="text-decoration: none; color: inherit; font-size: inherit">2027 Forecast for <br>The Year of The Rat</a></h3>
-<p class="m-only note-ex">After the turbulence of 2026, Rat has room to regain stability, with goodwill and stronger connections helping to open a more manageable path forward. Yet misunderstandings, misplaced trust and accumulating expenses could undermine that recovery, making financial restraint and clear agreements essential.</p>
-<a class="more" href="2027-forecast-year-of-the-rat.html" aria-label="Read the full entry: 2027 Forecast for The Year of The Rat" style="color: #000000">Read the full entry <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
-</div>
-<div class="reveal" style="display: flex; flex-direction: column; gap: 12px">
-<p class="h-label" style="font-size: 15px; color: #610303">2027 Zodiac Forecast</p>
-<h3 class="h-card" style="font-size: 25px; color: #000000"><a href="2027-forecast-year-of-the-ox.html" style="text-decoration: none; color: inherit; font-size: inherit">2027 Forecast for <br>The Year of The Ox</a></h3>
-<p class="m-only note-ex">Familiar arrangements may give way to unexpected changes for Ox, with experienced guidance offering a valuable perspective as new circumstances take shape. Financial losses, disrupted plans and mounting pressures will test its resilience, making preparation, measured decisions and careful responses especially important.</p>
-<a class="more" href="2027-forecast-year-of-the-ox.html" aria-label="Read the full entry: 2027 Forecast for The Year of The Ox" style="color: #000000"><span style="color: #000000">Read the full entry</span> <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
-</div>
-</div>
+{% endfor %}</div>
 </div>
 </div>
 </div>

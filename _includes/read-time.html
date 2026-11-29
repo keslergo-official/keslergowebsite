@@ -1,0 +1,1 @@
+{% if include.post.read_time %}{{ include.post.read_time }}{% else %}{% assign rt_words = include.post.content | strip_html | number_of_words %}{% assign rt = rt_words | plus: 199 | divided_by: 200 %}{% if rt < 1 %}1{% else %}{{ rt }}{% endif %}{% endif %}
