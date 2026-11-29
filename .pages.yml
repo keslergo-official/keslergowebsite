@@ -1,0 +1,122 @@
+# Pages CMS (app.pagescms.org): the editor for Field Notes.
+media:
+  input: assets/img/notes
+  output: /assets/img/notes
+  categories: [image]
+  rename: safe
+
+content:
+  - name: notes
+    label: Field Notes
+    type: collection
+    path: _posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{primary}.html"
+    view:
+      fields: [title, date, category]
+      primary: title
+      sort: [date, title]
+      search: [title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publish date
+        type: date
+        required: true
+        description: Newest date shows first on Field Notes and the homepage.
+        options:
+          format: yyyy-MM-dd
+      - name: category
+        label: Category
+        type: string
+        required: true
+        description: "Small label above the title, e.g. 2027 Zodiac Forecast, Feng Shui, Date Selection."
+      - name: description
+        label: Summary
+        type: text
+        required: true
+        description: One or two sentences. Shown on the Field Notes page, on phones on the homepage, and in Google results.
+      - name: image
+        label: Main photo
+        type: image
+        required: true
+        description: Shown at the top of the entry and on its Field Notes card. Landscape or square, under 1 MB (JPG).
+      - name: image_alt
+        label: Photo description
+        type: string
+        required: true
+        description: What the photo shows, for screen readers and Google, e.g. A luopan compass on a wooden desk.
+      - name: body
+        label: Entry
+        type: rich-text
+        options:
+          format: html
+          switcher: true
+      - name: cta_heading
+        label: Booking box heading (optional)
+        type: string
+      - name: cta_text
+        label: Booking box text
+        type: rich-text
+        description: The box at the end of the entry with the Send an Inquiry button. Leave empty to hide the box.
+        default: "<p><strong>2027 Annual Bazi Readings are now open for booking.</strong> Send us a message to inquire.</p>"
+        options:
+          format: html
+      - name: cta_background
+        label: Booking box colour
+        type: select
+        default: sand
+        options:
+          values:
+            - name: sand
+              label: Sand
+            - name: cream
+              label: Cream
+      - name: read_time
+        label: Minutes to read (optional)
+        type: number
+        description: Leave empty to work it out automatically.
+        options:
+          min: 1
+      - name: title_hero
+        type: string
+        hidden: true
+      - name: title_list
+        type: string
+        hidden: true
+      - name: title_home
+        type: string
+        hidden: true
+      - name: card_image
+        type: string
+        hidden: true
+      - name: more_image
+        type: string
+        hidden: true
+      - name: hero_section_style
+        type: string
+        hidden: true
+      - name: hero_wrap_style
+        type: string
+        hidden: true
+      - name: hero_h1_style
+        type: string
+        hidden: true
+      - name: hero_zoom_style
+        type: string
+        hidden: true
+      - name: hero_img_attrs
+        type: string
+        hidden: true
+      - name: card_img_attrs
+        type: string
+        hidden: true
+      - name: more_img_attrs
+        type: string
+        hidden: true
