@@ -1,6 +1,6 @@
 # Kesler Go — Jekyll settings for GitHub Pages
 title: Kesler Go
-url: https://keslergo.com
+url: https://www.keslergo.com
 baseurl: ""
 timezone: Asia/Manila
 permalink: /:title.html

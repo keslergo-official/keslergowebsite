@@ -1,6 +1,6 @@
 # Kesler Go website
 
-The live site at https://keslergo.com, built by GitHub Pages (Jekyll).
+The live site at https://www.keslergo.com, built by GitHub Pages (Jekyll).
 
 **To post a Field Note, see [POSTING-GUIDE.md](POSTING-GUIDE.md).**
 
@@ -16,7 +16,7 @@ assets/img/                           Photos, logos, icons (new blog photos: ass
 assets/js/                            Bazi calculator and contact form
 .pages.yml                            Settings for the Pages CMS editor
 _config.yml                           Jekyll settings
-CNAME                                 keslergo.com
+CNAME                                 www.keslergo.com
 sitemap.xml, robots.txt               For search engines (the sitemap updates itself)
 ```
 
@@ -25,7 +25,7 @@ sitemap.xml, robots.txt               For search engines (the sitemap updates it
 ## Publishing
 
 Settings → Pages → Deploy from a branch → **main**, **/(root)**.
-Custom domain: keslergo.com, with Enforce HTTPS ticked.
+Custom domain: www.keslergo.com, with Enforce HTTPS ticked.
 
 ## DNS (GoDaddy)
 
